@@ -1,0 +1,80 @@
+/* AuthGuard.css */
+
+/* Loading container - full screen centered */
+.auth-loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+/* Loading content wrapper */
+.auth-loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+/* Loading spinner */
+.auth-loading-spinner {
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid #e5e7eb;
+  border-top: 3px solid #3b82f6;
+  border-radius: 50%;
+  animation: auth-spin 1s linear infinite;
+}
+
+/* Spinner animation */
+@keyframes auth-spin {
+  0% { 
+    transform: rotate(0deg); 
+  }
+  100% { 
+    transform: rotate(360deg); 
+  }
+}
+
+/* Loading text */
+.auth-loading-text {
+  font-size: 1rem;
+  color: #6b7280;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .auth-loading-content {
+    padding: 1rem;
+  }
+  
+  .auth-loading-spinner {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-width: 2px;
+  }
+  
+  .auth-loading-text {
+    font-size: 0.875rem;
+  }
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+  .auth-loading-container {
+    background-color: #111827;
+  }
+  
+  .auth-loading-text {
+    color: #9ca3af;
+  }
+  
+  .auth-loading-spinner {
+    border-color: #374151;
+    border-top-color: #60a5fa;
+  }
+}

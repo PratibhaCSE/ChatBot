@@ -1,0 +1,110 @@
+/* ChatList.css */
+
+/* Main sidebar container */
+.chat-sidebar {
+  width: 16rem; /* w-64 equivalent */
+  background-color: #f9fafb; /* bg-gray-50 */
+  border-right: 1px solid #e5e7eb; /* border-r */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Loading and error states */
+.loading-message {
+  padding: 1rem;
+}
+
+.error-message {
+  padding: 1rem;
+  color: #dc2626; /* text-red-600 */
+}
+
+/* Sidebar header */
+.sidebar-header {
+  padding: 1rem;
+}
+
+.new-chat-button {
+  width: 100%;
+  background-color: #2563eb; /* bg-blue-600 */
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.new-chat-button:hover {
+  background-color: #1d4ed8; /* hover:bg-blue-700 */
+}
+
+/* Chat list container */
+.chat-list {
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Individual chat item */
+.chat-item {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.chat-item:hover {
+  background-color: #f3f4f6; /* hover:bg-gray-100 */
+}
+
+.chat-item.selected {
+  background-color: #eff6ff; /* bg-blue-50 */
+  border-left: 4px solid #2563eb; /* border-l-4 border-l-blue-600 */
+}
+
+/* Chat item content */
+.chat-title {
+  font-weight: 500;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-meta {
+  font-size: 0.75rem;
+  color: #6b7280; /* text-gray-500 */
+  margin-top: 0.25rem;
+}
+
+/* Empty state */
+.empty-state {
+  padding: 1rem;
+  color: #6b7280; /* text-gray-500 */
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .chat-sidebar {
+    width: 100%;
+    max-width: 16rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .chat-sidebar {
+    width: 14rem;
+  }
+  
+  .sidebar-header {
+    padding: 0.75rem;
+  }
+  
+  .chat-item {
+    padding: 0.5rem 0.75rem;
+  }
+}
